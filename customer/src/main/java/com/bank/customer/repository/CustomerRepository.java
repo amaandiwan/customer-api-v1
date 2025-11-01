@@ -8,7 +8,6 @@ import org.springframework.stereotype.Repository;
 @Repository
 public interface CustomerRepository extends JpaRepository<CustomerEntity, String> {
 
-    // Return max customerId as String (lexical max due to fixed length numeric strings)
-    @Query("SELECT MAX(c.customerId) FROM CustomerEntity c")
-    String findMaxCustomerId();
+	@Query("SELECT MAX(c.customerId) FROM CustomerEntity c")
+	String findMaxCustomerId();
 }
