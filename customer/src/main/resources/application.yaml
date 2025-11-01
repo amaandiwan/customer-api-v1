@@ -18,6 +18,9 @@ spring:
     properties:
       hibernate:
         dialect: org.hibernate.dialect.MySQLDialect
+  dependencies:
+    account:
+      apiUrl: http://localhost:8082/bank/account
 
 logging:
   level:
