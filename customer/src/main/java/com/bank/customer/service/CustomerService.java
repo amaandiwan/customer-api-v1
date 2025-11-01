@@ -27,7 +27,7 @@ public class CustomerService {
 	@Autowired
     private RestTemplate restTemplate;
 	
-	@Value("http://localhost:8082/bank/account")
+	@Value("${spring.dependencies.account.apiUrl}")
     private String accountApiServiceUrl;
 
 	private CustomerEntity convertToEntity(CustomerModel model) {
