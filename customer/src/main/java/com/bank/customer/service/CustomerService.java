@@ -1,8 +1,8 @@
 package com.bank.customer.service;
 
-import com.bank.customer.entity.CustomerEntity;
-import com.bank.customer.model.CustomerModel;
-import com.bank.customer.repository.CustomerRepository;
+import com.bank.common_domain.model.CustomerModel;
+import com.bank.common_domain.entity.CustomerEntity;
+import com.bank.common_repository.repository.CustomerRepository;
 import org.springframework.beans.BeanUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
@@ -11,7 +11,6 @@ import org.springframework.http.HttpHeaders;
 import org.springframework.http.MediaType;
 import org.springframework.stereotype.Service;
 import org.springframework.web.client.RestTemplate;
-
 import java.math.BigInteger;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
