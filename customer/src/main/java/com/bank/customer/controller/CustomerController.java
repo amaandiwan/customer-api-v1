@@ -1,6 +1,6 @@
 package com.bank.customer.controller;
 
-import com.bank.customer.model.CustomerModel;
+import com.bank.common_domain.model.CustomerModel;
 import com.bank.customer.service.CustomerService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
